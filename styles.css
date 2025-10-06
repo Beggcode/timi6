@@ -1,0 +1,66 @@
+.header-div{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.header-div-2{
+    background-color: pink;
+    width: 100%;
+}
+
+.header-div-2 p {
+    margin: 0px;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    height: min-content;
+}
+
+.p-2{
+    display: flex;
+    align-self: flex-end;
+    width: 50%;
+}
+
+.box-container{
+    background-color: azure;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+/* Fyrstu boxin */
+.box{
+    background-color: darksalmon;
+    display: flex;
+    padding: 20px;
+    width: 50px;
+    margin: 10px;
+
+}
+
+.box1{
+    background-color: yellow;
+}
+
+.box2{
+    background-color: green;
+}
+
+.box3{
+    background-color: blue;
+}
+
+/* Seinni boxin */
+
+.box-container-2{
+    background-color: rgb(251, 184, 228);
+    padding: 20px;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-end;
+}
